@@ -10,7 +10,7 @@ Scored work from [DataDriven](https://datadriven.io/u/zesty_moon_5851), committe
 |---|---|---|---|
 | [Live Wire](./practice/sql/live-wire) | SQL | Medium | 2026-12-05 |
 | [Where the Data Breaks](./practice/sql/where-the-data-breaks) | SQL | Medium | 2026-11-26 |
-| [Top Product Categories](./practice/sql/top-product-categories) | SQL | Easy | 2026-11-23 |
+| [The Front Window](./practice/sql/the-front-window) | SQL | Easy | 2026-11-23 |
 | [The Second Time Around](./practice/sql/the-second-time-around) | SQL | Medium | 2026-11-17 |
 | [The Holiday Top Shelf](./practice/sql/the-holiday-top-shelf) | SQL | Hard | 2026-11-14 |
 | [Follow the Money](./practice/sql/follow-the-money) | SQL | Easy | 2026-11-14 |
