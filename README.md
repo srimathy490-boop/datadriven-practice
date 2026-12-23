@@ -17,7 +17,7 @@ Scored work from [DataDriven](https://datadriven.io/u/zesty_moon_5851), committe
 | [The Floor Price](./practice/sql/the-floor-price) | SQL | Medium | 2026-11-13 |
 | [Open Wounds](./practice/sql/open-wounds) | SQL | Hard | 2026-11-08 |
 | [Peak Spending Month](./practice/sql/peak-spending-month) | SQL | Easy | 2026-11-07 |
-| [Verify Commit ID Uniqueness](./practice/sql/verify-commit-id-uniqueness) | SQL | Easy | 2026-11-06 |
+| [Phantom Engineers](./practice/sql/phantom-engineers) | SQL | Easy | 2026-11-06 |
 | [The Cold Shoulder](./practice/sql/the-cold-shoulder) | SQL | Medium | 2026-11-01 |
 | [Where You Stand](./practice/sql/where-you-stand) | SQL | Hard | 2026-10-31 |
 | [The Repo Elder](./practice/sql/the-repo-elder) | SQL | Medium | 2026-10-31 |
