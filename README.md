@@ -35,7 +35,7 @@ Scored work from [DataDriven](https://datadriven.io/u/zesty_moon_5851), committe
 | [Rock Bottom](./practice/sql/rock-bottom) | SQL | Medium | 2026-10-13 |
 | [Back Again](./practice/sql/back-again) | SQL | Medium | 2026-10-11 |
 | [The Long Tail](./practice/sql/the-long-tail) | SQL | Medium | 2026-10-06 |
-| [Non-Bot Acknowledged Alerts](./practice/sql/non-bot-acknowledged-alerts) | SQL | Medium | 2026-10-03 |
+| [When the Alarm Sounds](./practice/sql/when-the-alarm-sounds) | SQL | Medium | 2026-10-03 |
 | [The Price of Clouds](./practice/sql/the-price-of-clouds) | SQL | Easy | 2026-09-29 |
 
 <!-- datadriven:index:end -->
