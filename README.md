@@ -27,7 +27,7 @@ Scored work from [DataDriven](https://datadriven.io/u/zesty_moon_5851), committe
 | [Stock Status](./practice/sql/stock-status) | SQL | Medium | 2026-10-28 |
 | [Nobody's Pager](./practice/sql/nobody-s-pager) | SQL | Easy | 2026-10-26 |
 | [Users With Admin Tokens](./practice/sql/users-with-admin-tokens) | SQL | Easy | 2026-10-25 |
-| [Deployment Duration by Status](./practice/sql/deployment-duration-by-status) | SQL | Medium | 2026-10-23 |
+| [One and the Same](./practice/sql/one-and-the-same) | SQL | Medium | 2026-10-23 |
 | [Making the Menu](./practice/sql/making-the-menu) | SQL | Easy | 2026-10-21 |
 | [Top Metric Values](./practice/sql/top-metric-values) | SQL | Easy | 2026-10-17 |
 | [Kings of the Aisle](./practice/sql/kings-of-the-aisle) | SQL | Hard | 2026-10-15 |
