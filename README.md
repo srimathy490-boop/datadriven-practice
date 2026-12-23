@@ -21,7 +21,7 @@ Scored work from [DataDriven](https://datadriven.io/u/zesty_moon_5851), committe
 | [Click-Through by Campaign](./practice/sql/click-through-by-campaign) | SQL | Medium | 2026-11-01 |
 | [Where You Stand](./practice/sql/where-you-stand) | SQL | Hard | 2026-10-31 |
 | [Tenure Mentorship Match](./practice/sql/tenure-mentorship-match) | SQL | Medium | 2026-10-31 |
-| [Monthly Running Total](./practice/sql/monthly-running-total) | SQL | Medium | 2026-10-30 |
+| [The Long Sell](./practice/sql/the-long-sell) | SQL | Medium | 2026-10-30 |
 | [Tiers of Want](./practice/sql/tiers-of-want) | SQL | Hard | 2026-10-30 |
 | [Error Category Breakdown](./practice/sql/error-category-breakdown) | SQL | Medium | 2026-10-28 |
 | [Stock Status](./practice/sql/stock-status) | SQL | Medium | 2026-10-28 |
