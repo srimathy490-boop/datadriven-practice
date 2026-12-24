@@ -14,7 +14,7 @@ Scored work from [DataDriven](https://datadriven.io/u/zesty_moon_5851), committe
 | [The Second Time Around](./practice/sql/the-second-time-around) | SQL | Medium | 2026-11-17 |
 | [The Holiday Top Shelf](./practice/sql/the-holiday-top-shelf) | SQL | Hard | 2026-11-14 |
 | [Follow the Money](./practice/sql/follow-the-money) | SQL | Easy | 2026-11-14 |
-| [The Floor Price](./practice/sql/the-floor-price) | SQL | Medium | 2026-11-13 |
+| [Sky High](./practice/sql/sky-high) | SQL | Medium | 2026-11-13 |
 | [Open Wounds](./practice/sql/open-wounds) | SQL | Hard | 2026-11-08 |
 | [Heavy Weather](./practice/sql/heavy-weather) | SQL | Easy | 2026-11-07 |
 | [Phantom Engineers](./practice/sql/phantom-engineers) | SQL | Easy | 2026-11-06 |
